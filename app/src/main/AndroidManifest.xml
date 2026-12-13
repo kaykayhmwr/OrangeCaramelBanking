@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_INTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!--  Thêm permissions cho Google Maps  -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-feature android:name="android.hardware.camera" android:required="true" />
+    <uses-feature android:name="android.hardware.camera.front" android:required="true" />
+
+    <uses-feature
+        android:name="android.hardware.biometrics.face"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OrangeCaramelBanking">
+
+        <!--  Google Maps API Key  -->
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyB-nq0COCLs6ny_6EoGaOGG3Vv9AVHUvpI"/>
+        <!--  Google Play Services version  -->
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- LOGIN (LAUNCHER) -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <activity
+            android:name=".ui.customer.CustomerDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.bankofficer.BankOfficerDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.CreateCustomerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.CustomerListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.CustomerDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.ekyc.FaceRecognitionActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.ekyc.EkycVerificationActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.ekyc.EkycVerificationListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.CustomerUpdateRequestActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.CustomerRequestsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.CustomerProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.ChangePasswordActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.bankofficer.SavingPlanManagerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.bankofficer.CreateSavingPlanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.bankofficer.SavingPlanDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.TransferWithinBankActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.customer.OtpVerificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.customer.TransferSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.SavingAccountDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.MortgageAccountDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.customer.TransferOtherBankActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.OtpVerificationOtherBankActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.TransferOtherBankSuccessActivity"
+            android:exported="false" />
+
+        <!-- Thêm vào AndroidManifest.xml -->
+
+        <activity
+            android:name=".ui.customer.VNPayResultActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <!-- Thêm intent filter cho deep link VNPay return -->
+        <activity
+            android:name=".ui.customer.VNPayWebViewActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="orangecaramelbanking" />
+                <data android:host="vnpay-return" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.customer.TransactionHistoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.maps.MapsActivity"
+            android:exported="false"/>
+
+        <!-- Thêm các activity mới -->
+        <activity
+            android:name=".ui.customer.UtilitiesPaymentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.ElectricityPaymentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.WaterPaymentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.UtilityOtpVerificationActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.PhoneTopupActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.FlightTicketActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.MovieTicketActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.HotelBookingActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ui.customer.EcommercePaymentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.TransactionDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.SavingDepositActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.customer.SavingWithdrawActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.customer.MortgagePaymentActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

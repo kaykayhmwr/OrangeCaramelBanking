@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/imgFace"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/ic_faceid"
+        app:tint="@color/primary_color"
+        android:scaleType="centerCrop"/>
+
+    <Button
+        android:id="@+id/btnCapture"
+        android:text="Capture Face"
+        android:fontFamily="@font/f1"
+        android:backgroundTint="@color/primary_color"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnUpload"
+        android:text="Upload and Submit eKYC"
+        android:fontFamily="@font/f1"
+        android:backgroundTint="@color/primary_color"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

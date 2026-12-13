@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/txtCustomerName"
+            android:layout_width="380dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="8dp"
+            android:fontFamily="@font/f2"
+            android:text="Customer Name"
+            android:textAlignment="center"
+            android:textColor="@color/primary_color"
+            android:textSize="35sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtCustomerId"
+            android:layout_width="381dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-11dp"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/f1"
+            android:text="Customer ID: 123456"
+            android:textAlignment="center"
+            android:textColor="@color/primary_color"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/txtField"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Field: Full Name"
+            android:fontFamily="@font/f1"
+            android:textSize="20sp"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtOldValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Old Value: John Doe"
+            android:layout_marginTop="-1dp"
+            android:textSize="20sp"
+            android:fontFamily="@font/f1"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtNewValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="New Value: Jane Doe"
+            android:layout_marginTop="-1dp"
+            android:fontFamily="@font/f1"
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtReason"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/f1"
+            android:text="Reason: Need to update name after marriage"
+            android:layout_marginTop="-15dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/txtSubmittedAt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submitted: 01/01/2023 10:30"
+            android:layout_marginTop="-13dp"
+            android:fontFamily="@font/f1"
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status: PENDING"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/f1"
+            android:textSize="20sp"
+            android:textColor="@color/primary_color"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtReviewedBy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reviewed By: Officer001"
+            android:layout_marginTop="-14dp"
+            android:fontFamily="@font/f1"
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtReviewedAt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reviewed At: 02/01/2023 14:30"
+            android:layout_marginTop="-1dp"
+            android:fontFamily="@font/f1"
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtNotes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notes: Request approved"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/f1"
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="8dp" />
+
+    </LinearLayout>
+</ScrollView>

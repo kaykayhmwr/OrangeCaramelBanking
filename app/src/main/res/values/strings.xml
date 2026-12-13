@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">OrangeCaramelBanking</string>
+    <!-- Biometric Strings -->
+    <string name="biometric_prompt_title">Xác thực sinh trắc học</string>
+    <string name="biometric_prompt_subtitle">Đặt ngón tay lên cảm biến hoặc nhìn vào camera</string>
+    <string name="biometric_negative_button">Hủy</string>
+
+    <!-- Status Messages -->
+    <string name="biometric_not_available">Thiết bị không hỗ trợ sinh trắc học</string>
+    <string name="biometric_not_enrolled">Vui lòng đăng ký vân tay/khuôn mặt trong cài đặt hệ thống</string>
+    <string name="biometric_enrolled">Đã đăng ký sinh trắc học</string>
+
+    <!-- Button Texts -->
+    <string name="btn_test_auth">TEST XÁC THỰC</string>
+    <string name="btn_enroll_biometric">ĐĂNG KÝ SINH TRẮC</string>
+    <string name="btn_view_logs">XEM LOGS</string>
+    <string name="btn_cancel">HỦY</string>
+
+    <!-- Transaction Types -->
+    <string name="transaction_transfer">Chuyển tiền</string>
+    <string name="transaction_withdraw">Rút tiền</string>
+    <string name="transaction_payment">Thanh toán</string>
+</resources>

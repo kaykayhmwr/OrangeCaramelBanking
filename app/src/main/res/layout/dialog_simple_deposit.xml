@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:layout_marginTop="200dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter initial deposit amount for saving account:"
+        android:textSize="18dp"
+        android:textAlignment="center"
+        android:fontFamily="@font/f1"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etDepositAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Amount in VND"
+        android:textSize="35dp"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        android:inputType="numberDecimal"
+        android:text="1000000"
+        android:fontFamily="@font/f2"/>
+
+</LinearLayout>

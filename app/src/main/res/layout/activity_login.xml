@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"
+        android:layout_marginTop="200dp"
+        android:layout_marginBottom="10dp"
+        android:src="@drawable/ic_applogo"
+        app:tint="@color/primary_color" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Orange Caramel Banking"
+        android:layout_gravity="center"
+        android:textAlignment="center"
+        android:fontFamily="@font/f2"
+        android:textColor="@color/primary_color"
+        android:textSize="51dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <EditText
+        android:id="@+id/edtEmail"
+        android:hint="Email"
+        android:textColorHint="@color/primary_color"
+        android:textColor="@color/primary_color"
+        android:textSize="25sp"
+        android:fontFamily="@font/f1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtPassword"
+        android:hint="Password"
+        android:textColorHint="@color/primary_color"
+        android:textColor="@color/primary_color"
+        android:textSize="25sp"
+        android:fontFamily="@font/f1"
+        android:inputType="textPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="Login"
+        android:textSize="20sp"
+        android:fontFamily="@font/f1"
+        android:backgroundTint="@color/primary_color"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

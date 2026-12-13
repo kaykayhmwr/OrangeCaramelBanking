@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Old and New Rate -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/txtOldRate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Previous Interest Rate: 4.30%"
+                android:fontFamily="@font/f1"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/txtNewRate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="New Interest Rate: 4.50%"
+                android:fontFamily="@font/f1"
+                android:textColor="@color/green"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Rate Change -->
+        <TextView
+            android:id="@+id/txtRateChange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Change: +0.20%"
+            android:fontFamily="@font/f1"
+            android:textColor="@color/green"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Effective Date -->
+        <TextView
+            android:id="@+id/txtEffectiveDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Effective From: 01/01/2024 10:30"
+            android:fontFamily="@font/f1"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Changed By -->
+        <TextView
+            android:id="@+id/txtChangedBy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Updated by: Nguyễn Văn A"
+            android:fontFamily="@font/f1"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Reason -->
+        <TextView
+            android:id="@+id/txtReason"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reason: Adjusted according to the new policy"
+            android:textColor="@color/text_primary"
+            android:fontFamily="@font/f1"
+            android:textSize="12sp"
+            android:ellipsize="end"
+            android:maxLines="2" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

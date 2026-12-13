@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<!--    <item-->
+<!--        android:id="@+id/menu_my_info"-->
+<!--        android:icon="@drawable/ic_person"-->
+<!--        android:title="My Information" />-->
+<!--    <item-->
+<!--        android:id="@+id/menu_modify_request"-->
+<!--        android:icon="@drawable/ic_request"-->
+<!--        android:title="Create Modifying Request" />-->
+<!--    <item-->
+<!--        android:id="@+id/menu_my_ekyc"-->
+<!--        android:icon="@drawable/ic_ekyc"-->
+<!--        android:title="My eKYC" />-->
+<!--    <item-->
+<!--        android:id="@+id/menu_logout"-->
+<!--        android:icon="@drawable/ic_logout"-->
+<!--        android:title="Logout" />-->
+</menu>

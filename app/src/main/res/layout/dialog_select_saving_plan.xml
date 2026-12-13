@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_marginTop="30dp"
+        android:id="@+id/txtDialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Saving Plan"
+        android:textAlignment="center"
+        android:fontFamily="@font/f1"
+        android:textColor="@color/text_primary"
+        android:textSize="30sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Customer Info -->
+    <TextView
+        android:id="@+id/txtCustomerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Customer: [Name]"
+        android:fontFamily="@font/f1"
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Initial Balance -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etInitialBalance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Initial Deposit Amount (VND)"
+            android:fontFamily="@font/f1"
+            android:inputType="numberDecimal"
+            android:text="1000000" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Plan Info (sẽ được cập nhật khi chọn plan) -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardPlanInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/txtSelectedPlanName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selected Plan: None"
+                android:fontFamily="@font/f1"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Term:"
+                    android:fontFamily="@font/f1"
+                    android:textColor="@color/text_secondary" />
+
+                <TextView
+                    android:id="@+id/txtPlanTerm"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="12 months"
+                    android:fontFamily="@font/f1"
+                    android:textAlignment="textEnd"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Interest Rate:"
+                    android:fontFamily="@font/f1"
+                    android:textColor="@color/text_secondary" />
+
+                <TextView
+                    android:id="@+id/txtPlanInterestRate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="5.5%"
+                    android:fontFamily="@font/f1"
+                    android:textAlignment="textEnd"
+                    android:textColor="@color/green" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Min Deposit:"
+                    android:fontFamily="@font/f1"
+                    android:textColor="@color/text_secondary" />
+
+                <TextView
+                    android:id="@+id/txtMinDeposit"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/f1"
+                    android:text="1,000,000 VND"
+                    android:textAlignment="textEnd"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Select Plan Button -->
+    <Button
+        android:id="@+id/btnSelectPlan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Saving Plan"
+        android:fontFamily="@font/f1"
+        android:textSize="18dp"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/primary_color"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Error Message -->
+    <TextView
+        android:id="@+id/txtErrorMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:fontFamily="@font/f1"
+        android:textColor="@color/red"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+</LinearLayout>
